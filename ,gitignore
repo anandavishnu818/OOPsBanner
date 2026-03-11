@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Vehicle Parking Management System">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Vehicle Superclass -->
+        <mxCell id="2" value="Vehicle&#xa;----------------------&#xa;vehicleID : String&#xa;vehicleNumber : String&#xa;vehicleType : String&#xa;entryTime : DateTime&#xa;exitTime : DateTime&#xa;----------------------&#xa;+ enterParking()&#xa;+ exitParking()&#xa;+ calculateParkingFee()" style="shape=rectangle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="100" width="250" height="220" as="geometry"/>
+        </mxCell>
+
+        <!-- Car Subclass -->
+        <mxCell id="3" value="Car&#xa;----------------------&#xa;numberOfDoors : int&#xa;----------------------&#xa;+ openTrunk()" style="shape=rectangle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="400" width="220" height="140" as="geometry"/>
+        </mxCell>
+
+        <!-- Bike Subclass -->
+        <mxCell id="4" value="Bike&#xa;----------------------&#xa;helmetStorage : Boolean&#xa;----------------------&#xa;+ parkInCompactSlot()" style="shape=rectangle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="400" width="220" height="140" as="geometry"/>
+        </mxCell>
+
+        <!-- ParkingSlot Superclass -->
+        <mxCell id="5" value="ParkingSlot&#xa;----------------------&#xa;slotID : String&#xa;slotType : String&#xa;isAvailable : Boolean&#xa;----------------------&#xa;+ assignSlot()&#xa;+ freeSlot()&#xa;+ checkAvailability()" style="shape=rectangle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="100" width="220" height="200" as="geometry"/>
+        </mxCell>
+
+        <!-- User Superclass -->
+        <mxCell id="6" value="User&#xa;----------------------&#xa;userID : String&#xa;name : String&#xa;phoneNumber : String&#xa;----------------------&#xa;+ register()&#xa;+ login()&#xa;+ makePayment()" style="shape=rectangle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="100" width="220" height="200" as="geometry"/>
+        </mxCell>
+
+        <!-- Inheritance Arrows -->
+        <mxCell id="7" style="endArrow=block;endFill=0;" edge="1" parent="1" source="3" target="2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="8" style="endArrow=block;endFill=0;" edge="1" parent="1" source="4" target="2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
